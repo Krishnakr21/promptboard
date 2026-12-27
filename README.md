@@ -74,6 +74,10 @@ On Vercel, import the repository and set `DATABASE_URL` and `GEMINI_API_KEY`. Fo
 
 There is no limit on how much one person can ask, so anyone who signs up uses your Gemini quota. A key from the free tier is the safest choice: when its limit is reached, it stops answering instead of costing money.
 
+## Contributing
+
+Bug reports and pull requests are welcome. [CONTRIBUTING.md](CONTRIBUTING.md) explains how to start, and how to add a new block.
+
 ## License
 
 [MIT](LICENSE)
